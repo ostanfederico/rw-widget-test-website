@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Roasters — Single Origin Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    window.__RW_WIDGET_CONFIG__ = {
+      affiliateId: 'demo123',
+      workerUrl: 'http://localhost:8788',
+      siteKey: '0x4AAAAAADI83xY4c3MYW9Q4',
+    };
+  </script>
+  <script src="http://localhost:8788/widget.js"></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav__logo">Atlas<em>Roasters</em></div>
+    <nav class="nav__links">
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+      <a href="#checkout">Buy</a>
+    </nav>
+    <div class="nav__cart">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg-texture"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Single Origin · Small Batch · Direct Trade</p>
+      <h1 class="hero__title">Coffee that<br /><em>tells a story.</em></h1>
+      <p class="hero__subtitle">Sourced from the highlands of Ethiopia, Colombia, and Guatemala. Roasted to order in Brooklyn.</p>
+      <a href="#checkout" class="btn btn--primary">Shop Now</a>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__cup">
+        <div class="cup-body">
+          <div class="cup-steam">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="cup-liquid"></div>
+        </div>
+        <div class="cup-saucer"></div>
+      </div>
+      <div class="hero__badge">Est. <strong>2018</strong></div>
+    </div>
+    <div class="hero__scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <section class="products" id="products">
+    <div class="products__header">
+      <span class="section-tag">Our Coffees</span>
+      <h2>The Current<br /><em>Collection</em></h2>
+    </div>
+    <div class="products__grid">
+
+      <article class="product-card" data-sku="ETH-001" data-name="Yirgacheffe Natural" data-price="24.00">
+        <div class="product-card__img">
+          <div class="product-card__blob blob--amber"></div>
+          <div class="product-card__icon">☕</div>
+        </div>
+        <div class="product-card__body">
+          <span class="product-card__origin">Ethiopia</span>
+          <h3>Yirgacheffe Natural</h3>
+          <p>Blueberry, jasmine, dark chocolate. Washed process at 1900m elevation.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price">$24.00</span>
+            <button class="btn btn--ghost" onclick="selectProduct('ETH-001', 'Yirgacheffe Natural', 24.00)">Select</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card featured" data-sku="COL-002" data-name="Huila Honey Process" data-price="22.00">
+        <div class="product-card__img">
+          <div class="product-card__blob blob--red"></div>
+          <div class="product-card__icon">🫘</div>
+        </div>
+        <div class="product-card__tag">Best Seller</div>
+        <div class="product-card__body">
+          <span class="product-card__origin">Colombia</span>
+          <h3>Huila Honey Process</h3>
+          <p>Stone fruit, brown sugar, hazelnut. Honey process, grown by the Muñoz family.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price">$22.00</span>
+            <button class="btn btn--ghost" onclick="selectProduct('COL-002', 'Huila Honey Process', 22.00)">Select</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-sku="GTM-003" data-name="Antigua Washed" data-price="20.00">
+        <div class="product-card__img">
+          <div class="product-card__blob blob--green"></div>
+          <div class="product-card__icon">🌿</div>
+        </div>
+        <div class="product-card__body">
+          <span class="product-card__origin">Guatemala</span>
+          <h3>Antigua Washed</h3>
+          <p>Caramel, citrus peel, milk chocolate. Classic Antigua profile at its peak.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price">$20.00</span>
+            <button class="btn btn--ghost" onclick="selectProduct('GTM-003', 'Antigua Washed', 20.00)">Select</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CHECKOUT / WIDGET ZONE -->
+  <section class="checkout" id="checkout">
+    <div class="checkout__detail">
+      <span class="section-tag">Checkout</span>
+      <h2 id="checkout-name">Huila Honey Process</h2>
+      <p class="checkout__origin" id="checkout-origin">Colombia · Honey Process</p>
+      <ul class="checkout__features">
+        <li><span class="check">✓</span> Roasted to order, ships in 2–3 days</li>
+        <li><span class="check">✓</span> 250g resealable kraft bag</li>
+        <li><span class="check">✓</span> Free shipping over $40</li>
+        <li><span class="check">✓</span> Satisfaction guaranteed</li>
+      </ul>
+      <div class="checkout__qty">
+        <label>Quantity</label>
+        <div class="qty-control">
+          <button onclick="changeQty(-1)">−</button>
+          <span id="qty-display">1</span>
+          <button onclick="changeQty(1)">+</button>
+        </div>
+      </div>
+      <div class="checkout__total">
+        <span>Total</span>
+        <strong id="checkout-total">$22.00</strong>
+      </div>
+    </div>
+
+    <div class="checkout__widget-zone">
+      <div class="widget-label">Payment</div>
+
+      <!-- ═══════════════════════════════════════════════ -->
+      <!--  WIDGET EMBED — place your widget script here  -->
+      <!-- ═══════════════════════════════════════════════ -->
+      <div id="widget-container"></div>
+      <!-- ═══════════════════════════════════════════════ -->
+
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about" id="about">
+    <div class="about__inner">
+      <div class="about__text">
+        <span class="section-tag">Our Story</span>
+        <h2>Small team.<br /><em>Big obsession.</em></h2>
+        <p>We started in a Brooklyn garage with a 1kg sample roaster and a shared Google Sheet of green coffee contacts. Seven years later we still roast every batch ourselves — just with better equipment and a loading dock.</p>
+      </div>
+      <div class="about__stats">
+        <div class="stat">
+          <strong>12</strong>
+          <span>Origins sourced<br />this season</span>
+        </div>
+        <div class="stat">
+          <strong>48h</strong>
+          <span>From roast<br />to your door</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Direct trade<br />relationships</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">Atlas<em>Roasters</em></div>
+        <p>Brooklyn, NY · Since 2018</p>
+      </div>
+      <div class="footer__links">
+        <h4>Shop</h4>
+        <a href="#">Single Origin</a>
+        <a href="#">Blends</a>
+        <a href="#">Subscriptions</a>
+        <a href="#">Equipment</a>
+      </div>
+      <div class="footer__links">
+        <h4>Company</h4>
+        <a href="#">About Us</a>
+        <a href="#">Sourcing</a>
+        <a href="#">Wholesale</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer__links">
+        <h4>Help</h4>
+        <a href="#">Shipping & Returns</a>
+        <a href="#">Grind Guide</a>
+        <a href="#">Brew Methods</a>
+        <a href="#">FAQ</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Atlas Roasters. All rights reserved.</span>
+      <span>Built for widget testing.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
